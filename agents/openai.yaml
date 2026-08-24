@@ -1,0 +1,4 @@
+interface:
+  display_name: "Notify"
+  short_description: "通过 Telegram 发送纯文本或图片形式的任务完成状态通知"
+  default_prompt: "Use $notify to send me a Telegram notification when the task is complete."
